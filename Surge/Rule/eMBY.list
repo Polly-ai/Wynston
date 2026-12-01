@@ -17,7 +17,7 @@ DOMAIN-SUFFIX,l.poloemby.xyz
 DOMAIN-SUFFIX,dabs.poloemby.xyz
 # 终点站
 DOMAIN-SUFFIX,c.emby.wtf
-# 纸片人emby
+# 纸片人 emby
 DOMAIN-SUFFIX,embyplus.org
 DOMAIN-SUFFIX,v2.embyplus.org
 # 二刺猿
@@ -82,7 +82,8 @@ DOMAIN-SUFFIX,emby.605305.xyz
 # Lunaris vault
 DOMAIN-SUFFIX,lunarisvault.com
 # 这只猫emby
-DOMAIN-SUFFIX,media.wovh.eu.org
+DOMAIN-SUFFIX,vipdc.covh.eu.org
+DOMAIN-SUFFIX,eb.zzm.li
 # 非越emby
 DOMAIN-SUFFIX,cf.sfcj.org
 DOMAIN-SUFFIX,media.emby.pro
@@ -97,12 +98,13 @@ DOMAIN-SUFFIX,yuchu.yusen.cc.cd
 DOMAIN-SUFFIX,cf.aixj.de
 # 周三晚&Chefs Secret Menu
 DOMAIN-SUFFIX,thxnk.cc
-# 盒马 emby+宸澄
+# 宸澄 eMBY
 DOMAIN-SUFFIX,embycc.wybcs.work
 # 流光画廊
 DOMAIN-SUFFIX,dqx99999.shop
 # 乐观
 DOMAIN-SUFFIX,emby.dijia.de
+DOMAIN-SUFFIX,emby.haosao.de
 # bbEmby
 DOMAIN-SUFFIX,emby.bbqwq.com
 # Nayovo服
@@ -115,13 +117,14 @@ DOMAIN-SUFFIX,emby.taotu.ink
 DOMAIN-SUFFIX,test.inemby.us.ci
 # ChaPanda
 DOMAIN-SUFFIX,emby.chapanda.site
+DOMAIN-SUFFIX,emby.teawaya.com
 # 海豚eMBY
 DOMAIN-SUFFIX,emby.barrybarry.top
 # KikuEmby(115)
 DOMAIN-SUFFIX,lucky.ucloudhost.top
 # WE eMBY
 DOMAIN-SUFFIX,a.wedg.top
-# 宸宇eMBY
+# 宸宇 eMBY
 DOMAIN-SUFFIX,media.dylan.xin
 DOMAIN-SUFFIX,hk2.dylan.xin
 # 404
